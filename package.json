@@ -1,0 +1,20 @@
+{
+  "name": "bank-account",
+  "version": "1.0.0",
+  "description": "Bank account with safe concurrent deposits/withdrawals using PostgreSQL row locks.",
+  "main": "src/bank-account.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "jest --runInBand",
+    "db:setup": "psql $DATABASE_URL -f db/setup.sql",
+    "smoke": "node scripts/smoke-test.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.0.0",
+    "express": "^5.2.1",
+    "pg": "^8.11.0"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0"
+  }
+}
